@@ -1,9 +1,6 @@
 header{
     padding-block: 32px;
     font: var(--text-md);
-    display: flex;
-    justify-content: space-between;
-    padding: 32px;
 }
 
 header .container{
