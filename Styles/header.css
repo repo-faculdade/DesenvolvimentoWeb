@@ -6,6 +6,11 @@ header{
     padding: 32px;
 }
 
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 #profile{
     display: flex;
     align-items: center;
@@ -24,14 +29,11 @@ header{
     display: flex;
     flex-direction: column;
     gap: 16px;
+    width: 280px;
 }
 
 #info li{
     display: flex;
     align-items: center;
     gap: 8px;
-}
-
-#container{
-    display: flex;
 }
